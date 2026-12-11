@@ -33,3 +33,5 @@
 .server-icon{position:relative}.server-icon img{width:25px;height:25px;object-fit:contain}
 .mc-mark{width:22px;height:22px;vertical-align:middle;margin-right:7px;filter:drop-shadow(0 0 8px #8de14b35)}
 @media(max-width:650px){.brand-mark{width:34px;height:34px}}
+
+.google-icon{width:19px;height:19px;flex:none}.brand-mark{width:36px;height:36px}
