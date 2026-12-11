@@ -80,3 +80,5 @@
  .brand-mark{width:36px;height:36px;min-width:36px;max-width:36px;flex-basis:36px}
  .auth-card .field input{height:46px}
 }
+
+.quick-e{width:21px;height:21px;border-radius:6px;background:#a8e85e;color:#172313;display:grid;place-items:center;font:900 14px 'Space Grotesk',sans-serif}.demo-quick-btn{background:#f4f8f2;border-color:#dce7d9}
